@@ -1,0 +1,9 @@
+<ul class="mt-3">
+  @for (ingredient of ingredients; track $index) {
+  <li class="mt-2">
+    <span>{{ ingredient.amount }}</span> -
+    <strong>{{ ingredient.name }}</strong>
+    <button class="btn btn-sm btn-danger ms-2">Remove</button>
+  </li>
+  }
+</ul>
